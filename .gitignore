@@ -1,0 +1,62 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML checkpoints and large files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.keras
+
+# Dataset files
+datasets/raw/*
+datasets/processed/*
+datasets/splits/*
+
+# Preserve dataset documentation
+!datasets/README.md
+
+# Training outputs
+runs/
+wandb/
+lightning_logs/
+
+# Reports and temporary files
+*.log
+temp/
+tmp/
+uploads/
+outputs/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
